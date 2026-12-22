@@ -130,6 +130,8 @@ The worker honors environment overrides: `ASR_DEVICE`, `ASR_DTYPE`, `ASR_MAX_NEW
 ## Build the Pascal CLI demo with FPC
 
 ```powershell
+Pascal Make alternative: `pmmake demos\pascal\pmmake.pms --build --mode=Release` generates/corrects the `.lpi` project and builds via lazbuild (Z core units must be on the global FPC path; the executable name follows the `.lpr` base name).
+
 powershell -ExecutionPolicy Bypass -File scripts\build_pascal_demo.ps1 `
   -Fpc "<path-to-fpc.exe>" `
   -ZCoreDir "<dir-containing-Z.Core.pas>" `
