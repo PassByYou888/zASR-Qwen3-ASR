@@ -1,0 +1,17 @@
+# zASR-Qwen3-ASR model worker environment (the envs/qwen3-asr interpreter).
+# Verified with Python 3.12.10, qwen-asr, torch 2.10 and transformers on CPU and CUDA.
+#
+# CPU inference works with the default PyTorch CPU/CUDA wheels below.
+# GPU (CUDA) inference uses the same torch build compiled for CUDA; the
+# validated runtime used torch 2.10+cu126 on an NVIDIA GPU.
+# See https://github.com/QwenLM/Qwen3-ASR for upstream runtime notes.
+qwen-asr>=0.0.1
+torch>=2.2
+transformers>=4.57
+numpy>=1.24
+soundfile>=0.12.1
+scipy>=1.10.0
+
+# Audio decoding is done with soundfile (+ scipy resampling); torchaudio is
+# optional for extra formats. Model downloading is handled separately by
+# scripts/download_models.py (standard-library HTTPS fallback or ModelScope SDK).

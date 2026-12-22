@@ -1,0 +1,50 @@
+{
+  "app": "ASR",
+  "endpoint": "ipc:asr",
+  "out_dir": "${ASR_LAB_ROOT}/out",
+  "log_dir": "logs",
+  "default_model": "qwen3-asr-1.7b",
+  "max_audio_bytes": 268435456,
+  "worker_start_timeout_s": 600,
+  "worker_call_timeout_s": 600,
+  "models": {
+    "qwen3-asr-1.7b": {
+      "title": "Qwen3-ASR 1.7B multilingual speech recognition (30 languages + 22 Chinese dialects) - zASR-Qwen3-ASR standalone edition",
+      "upstream": "https://github.com/QwenLM/Qwen3-ASR",
+      "runtime": "qwen-asr / Transformers / PyTorch",
+      "license": "Apache-2.0",
+      "adapter": "qwen3_asr",
+      "aliases": [
+        "qwen3-asr",
+        "qwen-asr",
+        "qwen3asr",
+        "qwen3-asr-1.7b",
+        "qwen-asr-1.7b"
+      ],
+      "enabled": true,
+      "python": "${ASR_LAB_ROOT}/envs/qwen3-asr/Scripts/python.exe",
+      "model_dir": "${ASR_LAB_ROOT}/models/Qwen3-ASR-1.7B",
+      "required_files": [
+        "chat_template.json",
+        "config.json",
+        "configuration.json",
+        "generation_config.json",
+        "merges.txt",
+        "model-00001-of-00002.safetensors",
+        "model-00002-of-00002.safetensors",
+        "model.safetensors.index.json",
+        "preprocessor_config.json",
+        "tokenizer_config.json",
+        "vocab.json"
+      ],
+      "device": "auto",
+      "dtype": "auto",
+      "max_new_tokens": 512,
+      "max_inference_batch_size": 1,
+      "languages": [
+        "auto","zh","en","yue","ar","de","fr","es","pt","id","it","ko","ru","th","vi","ja","tr","hi","ms","nl","sv","da","fi","pl","cs","tl","fa","el","ro","hu","mk"
+      ],
+      "notes": "Offline weights from ModelScope PassByYou888/Qwen3-ASR-1.7B. CPU uses float32 by default; CUDA uses bfloat16 by default. Set ASR_DEVICE=cpu|cuda or ASR_DTYPE=float32|float16|bfloat16 to override. Qwen3-ASR emits punctuated text directly; use_itn is accepted for API compatibility."
+    }
+  }
+}
