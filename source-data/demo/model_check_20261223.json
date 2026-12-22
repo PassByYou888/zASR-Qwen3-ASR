@@ -1,0 +1,64 @@
+{
+  "ok": true,
+  "target": "<data-root>/models/Qwen3-ASR-1.7B",
+  "total_bytes": 4703055389,
+  "files": [
+    {
+      "file": "chat_template.json",
+      "bytes": 1161,
+      "ok": true
+    },
+    {
+      "file": "config.json",
+      "bytes": 6194,
+      "ok": true
+    },
+    {
+      "file": "configuration.json",
+      "bytes": 56,
+      "ok": true
+    },
+    {
+      "file": "generation_config.json",
+      "bytes": 142,
+      "ok": true
+    },
+    {
+      "file": "merges.txt",
+      "bytes": 1671853,
+      "ok": true
+    },
+    {
+      "file": "model-00001-of-00002.safetensors",
+      "bytes": 4220320824,
+      "ok": true
+    },
+    {
+      "file": "model-00002-of-00002.safetensors",
+      "bytes": 478200688,
+      "ok": true
+    },
+    {
+      "file": "model.safetensors.index.json",
+      "bytes": 64821,
+      "ok": true
+    },
+    {
+      "file": "preprocessor_config.json",
+      "bytes": 330,
+      "ok": true
+    },
+    {
+      "file": "tokenizer_config.json",
+      "bytes": 12487,
+      "ok": true
+    },
+    {
+      "file": "vocab.json",
+      "bytes": 2776833,
+      "ok": true
+    }
+  ],
+  "missing": [],
+  "undersized": []
+}

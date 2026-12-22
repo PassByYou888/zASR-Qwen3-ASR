@@ -1,0 +1,16 @@
+zASR-Qwen3-ASR Batch File Transcription
+Input : samples_batch
+Model : qwen3-asr-1.7b | Language: auto | ITN: on
+Bridge: http://127.0.0.1:8082/ASR/asr.transcribe
+Files : 3
+------------------------------------------------------------------------------
+[1/3] OK   01_en.mp3            7.18s audio    5.19s infer  RTF 0.723  [en/cpu/float32]
+       The tribal chief then called for the boy, and presented him with fifty pieces of gold.
+[2/3] OK   02_zh.mp3            5.62s audio    3.76s infer  RTF 0.669  [zh/cpu/float32]
+       開放時間：早上九點至下午五點。
+[3/3] OK   03_ja.mp3            7.23s audio    6.20s infer  RTF 0.858  [ja/cpu/float32]
+       うちの中学は弁当制で持っていけない場合は五十円の学校販売のパンを買う。
+------------------------------------------------------------------------------
+Summary: 3/3 succeeded | audio 20.03s | inference 15.16s | wall 15.65s
+JSON report: <data-root>\out\batch_cpu\batch_report.json
+MD report  : <data-root>\out\batch_cpu\batch_report.md

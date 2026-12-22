@@ -1,0 +1,81 @@
+{
+  "demo": "_1700_ZASR_Qwen3_ASR_CLI",
+  "time": "2026-12-23 03:39:33",
+  "endpoint": "ipc:asr",
+  "passed": 10,
+  "total": 10,
+  "ok": true,
+  "checks": [
+    {
+      "name": "service_ready",
+      "ok": true,
+      "detail": "ASR service ready: zASR-Qwen3-ASR 1.0.0  app=ASR  default=qwen3-asr-1.7b  models=1  ready=0  transcribe=0  fail=0"
+    },
+    {
+      "name": "client_connect",
+      "ok": true,
+      "detail": "endpoint=ipc:asr"
+    },
+    {
+      "name": "info",
+      "ok": true,
+      "detail": "zASR-Qwen3-ASR 1.0.0  app=ASR  default=qwen3-asr-1.7b  models=1  ready=0  transcribe=0  fail=0"
+    },
+    {
+      "name": "list_models",
+      "ok": true,
+      "detail": "count=1 default=qwen3-asr-1.7b qwen3-asr-1.7b=stopped"
+    },
+    {
+      "name": "list_languages",
+      "ok": true,
+      "detail": "count=31 default=auto"
+    },
+    {
+      "name": "transcribe_qwen3_asr",
+      "ok": true,
+      "detail": "[qwen3-asr-1.7b lang=en device=cuda] \"The tribal chief then called for the boy, and presented him with fifty pieces of gold.\"  audio=7.18s  elapsed=3.35s rtf=0.466"
+    },
+    {
+      "name": "error_unknown_model",
+      "ok": true,
+      "detail": "code=UNKNOWN_MODEL msg=unknown model 'no_such_model' (known: qwen3-asr-1.7b)"
+    },
+    {
+      "name": "error_missing_audio",
+      "ok": true,
+      "detail": "code=AUDIO_NOT_FOUND msg=audio file does not exist: demos/pascal/Binary/definitely_missing_audio.wav"
+    },
+    {
+      "name": "model_ready",
+      "ok": true,
+      "detail": "qwen3-asr-1.7b=ready ready_total=1"
+    },
+    {
+      "name": "service_stopped",
+      "ok": true,
+      "detail": "service stopped"
+    }
+  ],
+  "transcriptions": [
+    {
+      "ok": true,
+      "model": "qwen3-asr-1.7b",
+      "text": "The tribal chief then called for the boy, and presented him with fifty pieces of gold.",
+      "language": "en",
+      "requested_language": "auto",
+      "emotion": "",
+      "event": "",
+      "device": "cuda",
+      "audio_path": "samples/en.mp3",
+      "audio_format": "mp3",
+      "sample_rate": 48000,
+      "duration_s": 7.18,
+      "elapsed_s": 3.347,
+      "rtf": 0.466,
+      "wall_ms": 29070.4,
+      "error_code": "",
+      "error_message": ""
+    }
+  ]
+}

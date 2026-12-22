@@ -1,0 +1,35 @@
+{
+  "ok": true,
+  "data": {
+    "text": "The tribal chief then called for the boy, and presented him with fifty pieces of gold.",
+    "raw_text": "The tribal chief then called for the boy, and presented him with fifty pieces of gold.",
+    "language": "en",
+    "requested_language": "en",
+    "language_probability": 0.0,
+    "emotion": "",
+    "event": "",
+    "itn": true,
+    "tags": [],
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 7.18,
+        "text": "The tribal chief then called for the boy, and presented him with fifty pieces of gold."
+      }
+    ],
+    "duration_s": 7.18,
+    "sample_rate": 48000,
+    "channels": 1,
+    "elapsed_s": 4.8,
+    "rtf": 0.6685,
+    "device": "cpu",
+    "compute_type": "float32",
+    "audio_path": "samples/en.mp3",
+    "audio_bytes": 57441,
+    "model": "qwen3-asr-1.7b",
+    "model_id": "qwen3-asr-1.7b",
+    "audio_format": "mp3",
+    "requested_itn": true,
+    "wall_ms": 27902.5
+  }
+}

@@ -1,0 +1,11 @@
+[PASS] service_ready - ASR service ready: zASR-Qwen3-ASR 1.0.0  app=ASR  default=qwen3-asr-1.7b  models=1  ready=0  transcribe=0  fail=0
+[PASS] client_connect - endpoint=ipc:asr
+[PASS] info - zASR-Qwen3-ASR 1.0.0  app=ASR  default=qwen3-asr-1.7b  models=1  ready=0  transcribe=0  fail=0
+[PASS] list_models - count=1 default=qwen3-asr-1.7b qwen3-asr-1.7b=stopped
+[PASS] list_languages - count=31 default=auto
+[PASS] transcribe_qwen3_asr - [qwen3-asr-1.7b lang=en device=cuda] "The tribal chief then called for the boy, and presented him with fifty pieces of gold."  audio=7.18s  elapsed=3.35s rtf=0.466
+[PASS] error_unknown_model - code=UNKNOWN_MODEL msg=unknown model 'no_such_model' (known: qwen3-asr-1.7b)
+[PASS] error_missing_audio - code=AUDIO_NOT_FOUND msg=audio file does not exist: <repo>\demos\pascal\Binary\definitely_missing_audio.wav
+[PASS] model_ready - qwen3-asr-1.7b=ready ready_total=1
+[PASS] service_stopped - service stopped
+RESULT: 10/10 PASS

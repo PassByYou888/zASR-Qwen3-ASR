@@ -1,0 +1,51 @@
+{
+  "schema": "zASR-Qwen3-ASR-screenshots-v1",
+  "generated_on": "2026-12-23",
+  "source": "Real local runs of the zASR-Qwen3-ASR service and demos on an NVIDIA CUDA GPU (float32)",
+  "screenshots": [
+    {
+      "file": "demos/screenshots/1700_pascal_cli.jpg",
+      "demo": "_1700_ZASR_Qwen3_ASR_CLI",
+      "kind": "cli",
+      "format": "JPEG",
+      "width": 1380,
+      "height": 580,
+      "bytes": 131383,
+      "sha256": "0c4cc3f8dbde306601ec9ffe7c329c2c65d2c4c19fdb89a0395bcf9e678dff98",
+      "description": "Pascal CLI self-test 10/10 PASS terminal output (CUDA float32)"
+    },
+    {
+      "file": "demos/screenshots/1701_webui_desktop.jpg",
+      "demo": "_1701_ZASR_Qwen3_ASR_WebUI",
+      "kind": "webui_desktop",
+      "format": "JPEG",
+      "width": 1440,
+      "height": 840,
+      "bytes": 159442,
+      "sha256": "1485299b6cbf0dcbb9b9a4f075f4e7484f593637298660fb9c3c75336cd94cc0",
+      "description": "Responsive WebUI desktop transcription result for the English sample (CUDA)"
+    },
+    {
+      "file": "demos/screenshots/1701_webui_mobile.jpg",
+      "demo": "_1701_ZASR_Qwen3_ASR_WebUI",
+      "kind": "webui_mobile",
+      "format": "JPEG",
+      "width": 520,
+      "height": 1410,
+      "bytes": 132642,
+      "sha256": "c8186273ab7ff1b951d365ddd862451fc6e8a5483ed6a1331f8336852117f549",
+      "description": "Responsive WebUI mobile layout transcription result for the Chinese sample (CUDA)"
+    },
+    {
+      "file": "demos/screenshots/1702_file_batch.jpg",
+      "demo": "_1702_ZASR_Qwen3_ASR_FileReader",
+      "kind": "file_batch",
+      "format": "JPEG",
+      "width": 1380,
+      "height": 457,
+      "bytes": 95404,
+      "sha256": "4422af946a0161b7de38b35c38f4e8314986d9e103f06e55908a6498f08afdd0",
+      "description": "File batch transcription run with 3/3 multilingual audio files completed (CUDA)"
+    }
+  ]
+}
