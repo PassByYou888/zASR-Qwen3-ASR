@@ -15,6 +15,7 @@ This repository contains only the `qwen3-asr-1.7b` backend: `Qwen/Qwen3-ASR-1.7B
 - **Pascal client and CLI demo (1700):** `clients/pascal/` contains the shared ASR client units; `demos/pascal/_1700_ZASR_Qwen3_ASR_CLI/zasr_demo_cli.lpr` is a one-backend 10-check self-test that builds with FPC 3.2.2 and is written to stay Delphi-compatible.
 - **Responsive WebUI and mobile web demo (1701):** upload an audio clip or use a built-in sample from a desktop or mobile browser. Requests go through the LingoFuse HTTP Bridge (`POST /ASR/asr.transcribe`), then to the resident `ipc:asr` service.
 - **Audio-file batch demo (1702):** transcribe one file or a folder of audio files and write `batch_report.json` and `batch_report.md`.
+- **Native context prompt:** `asr.transcribe` accepts an optional `context` string (up to 2000 characters, `prompt` alias) and passes it to the Qwen3-ASR `context` argument. The response echoes `requested_context` and `requested_context_chars`.
 - **Beginner-friendly defaults:** the service finds a working control Python automatically when `ASR_SERVICE_PYTHON` is not set, checks every required model file before reporting ready, and exposes clear error codes for unsupported languages, missing audio, and unknown models.
 
 ## Verified results in this release
@@ -226,6 +227,7 @@ flowchart LR
 ## Service behavior and limits
 
 - **LingoFuse API:** `asr.info`, `asr.health`, `asr.list_models`, `asr.list_languages`, `asr.transcribe`, `asr.ping`, `asr.bye`, and `asr.shutdown`. Full request and response fields are in `docs/API.md`.
+- **Context prompt:** `asr.transcribe` accepts `context` (or its alias `prompt`), trimmed and truncated to 2000 characters, and forwards it to Qwen3-ASR. The response echoes `requested_context` and `requested_context_chars`.
 - **Accepted audio:** WAV, MP3, FLAC, OGG, and other formats supported by `libsndfile` are decoded locally by `soundfile`; `scipy` resamples to 16 kHz mono. AAC, M4A, WMA, and WebM are accepted by the control service's extension check but are not guaranteed to decode unless a suitable backend is installed. WAV at 16 kHz mono is the safest input.
 - **Audio size:** the service accepts files up to 256 MB; the WebUI upload proxy accepts up to 128 MB.
 - **Long audio:** Qwen3-ASR loads a long clip and decodes it in chunks internally; the service returns one transcript and a single segment span covering the file duration. For interactive demos, keep clips short (tens of seconds) so the browser waits only a few seconds.
