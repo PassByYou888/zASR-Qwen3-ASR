@@ -288,7 +288,7 @@ def transcribe(q):
     results = model.transcribe(
         audio=(audio_16k, 16000),
         language=qwen_language,
-        context="",
+        context=str(q.get("context") or "").strip()[:2000],
         return_time_stamps=False,
     )
     elapsed_s = time.perf_counter() - t0
