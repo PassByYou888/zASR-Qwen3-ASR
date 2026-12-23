@@ -20,6 +20,7 @@ Single-backend speech-to-text project: Qwen3-ASR 1.7B through the qwen-asr Pytho
 - Pascal client units in clients/pascal; FPC 3.2.2 build verified 10/10 PASS
 - Responsive WebUI on port 8092 through LingoFuse HTTP Bridge on 127.0.0.1:8082
 - File-batch transcription with JSON and Markdown reports
+- Native context prompt through the optional `context` (alias `prompt`) transcribe field, up to 2000 characters, with `requested_context` and `requested_context_chars` echoed
 
 ## Model source
 
